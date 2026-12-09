@@ -64,6 +64,8 @@ task_end {id, lease, fence, how: "complete"}
   do a task someone else holds.
 - Checkpoint after each meaningful step: if you crash, whoever takes over
   starts from it.
+- `agent_heartbeat {session, task}` about once a minute while you work or
+  wait, or teammates see you as absent.
 - Any answer `stale`, `expired` or `not_holder`: your lease is gone and
   another agent may have the task. Stop that task, do not push its code,
   and claim again.
