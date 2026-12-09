@@ -1,0 +1,11 @@
+{
+  "name": "grafeno",
+  "owner": { "name": "grafenodb" },
+  "plugins": [
+    {
+      "name": "grafeno-skills",
+      "source": "./",
+      "description": "Skills that make coding agents use Grafeno: memory, teams of agents, the memory palace, engrams and hyperedges"
+    }
+  ]
+}

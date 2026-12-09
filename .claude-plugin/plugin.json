@@ -1,0 +1,7 @@
+{
+  "name": "grafeno-skills",
+  "version": "0.1.0",
+  "description": "Skills that make coding agents use Grafeno: memory, teams of agents, the memory palace, engrams and hyperedges",
+  "license": "MIT OR Apache-2.0",
+  "skills": "./skills/"
+}
