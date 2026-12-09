@@ -34,11 +34,17 @@ Split the work into tasks that touch different files, three to eight:
 
 ```text
 task_create {id: "model", title: "...", description: "files, what done means", goal: "<goal id>"}
-task_create {id: "cli", title: "...", goal: "<goal id>", depends_on: ["model"]}
+task_create {id: "storage", title: "...", description: "...", goal: "<goal id>"}
+task_create {id: "release", title: "...", goal: "<goal id>", depends_on: ["model", "storage"]}
 ```
 
-Record the shared decisions (formats, names, layout) with `remember`
-before others start, so they follow them.
+Plan so that teammates can start at once: a chain of `depends_on` leaves
+everyone but you waiting. Before creating the tasks, `remember` the
+interfaces between them (module names, function signatures, file format,
+how to run the tests), so that tasks build against them instead of
+against each other's code; keep `depends_on` for a task that truly cannot
+start before another ends, such as the final check. Then claim one task
+yourself, like the others.
 
 ## 3. Claim, work, end
 
