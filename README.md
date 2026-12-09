@@ -37,7 +37,7 @@ sh install.sh
 # only this repository, in ./.agents/skills and ./.claude/skills
 sh install.sh --project
 # another folder
-sh install.sh --dir ~/.codex/skills
+sh install.sh --dir <another skills folder>
 ```
 
 ```powershell
