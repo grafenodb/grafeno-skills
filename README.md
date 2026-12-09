@@ -43,7 +43,7 @@ sh install.sh --dir <another skills folder>
 ```powershell
 .\install.ps1
 .\install.ps1 -Project
-.\install.ps1 -Dir "$HOME\.codex\skills"
+.\install.ps1 -Dir "<another skills folder>"
 ```
 
 Or by hand: copy each folder under `skills/` into the agent's `skills/`
